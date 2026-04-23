@@ -1,0 +1,128 @@
+{
+  "total_bold_supply": "33985421.957873968475652525",
+  "total_debt_pending": "143.565399093477517125",
+  "total_coll_value": "108842557.742257123944397542",
+  "total_sp_deposits": "20934533.583517075261353969",
+  "total_value_locked": "129777091.325774199205751511",
+  "max_sp_apy": "0.049290341824449614",
+  "branch": {
+    "WETH": {
+      "coll_active": "6551.127149649605332422",
+      "coll_default": "0",
+      "coll_price": "2364.5006",
+      "debt_recorded": "7780470.918628860638726364",
+      "debt_default": "0",
+      "sp_deposits": "8303485.901566160531208195",
+      "interest_accrual_1y": "236242.774545749364444344",
+      "interest_pending": "43.868521300732758695",
+      "batch_management_fees_pending": "3.704396633616523074",
+      "coll": "6551.127149649605332422",
+      "coll_value": "15490144.076022781598275018",
+      "debt_pending": "47.572917934349281769",
+      "debt_active": "7780518.491546794988008133",
+      "debt": "7780518.491546794988008133",
+      "value_locked": "23793629.977588942129483213",
+      "interest_rate_avg": "0.03036337164450122",
+      "sp_apy": "0.021338276840560764",
+      "apy_avg": "0.021338276840560764",
+      "sp_apy_avg_1d": "0.0213865049180426",
+      "sp_apy_avg_7d": "0.027320954316530678"
+    },
+    "wstETH": {
+      "coll_active": "26902.277758459288171914",
+      "coll_default": "0",
+      "coll_price": "2908.784481457552309053",
+      "debt_recorded": "21630297.250787940177359693",
+      "debt_default": "0",
+      "sp_deposits": "8808320.008394250934095762",
+      "interest_accrual_1y": "187550.23016845886477475",
+      "interest_pending": "34.826678965832544144",
+      "batch_management_fees_pending": "48.328657850781638962",
+      "coll": "26902.277758459288171914",
+      "coll_value": "78252928.059667043211938515",
+      "debt_pending": "83.155336816614183106",
+      "debt_active": "21630380.406124756791542799",
+      "debt": "21630380.406124756791542799",
+      "value_locked": "87061248.068061294146034277",
+      "interest_rate_avg": "0.008670685704415675",
+      "sp_apy": "0.015969296357568056",
+      "apy_avg": "0.015969296357568056",
+      "sp_apy_avg_1d": "0.02117038225532207",
+      "sp_apy_avg_7d": "0.01694741246341785"
+    },
+    "rETH": {
+      "coll_active": "5505.079708015474731907",
+      "coll_default": "0",
+      "coll_price": "2742.8277895018",
+      "debt_recorded": "4574653.788457167659566468",
+      "debt_default": "0",
+      "sp_deposits": "3822727.673556663796050012",
+      "interest_accrual_1y": "251231.404975188014505808",
+      "interest_pending": "6.022670667213411307",
+      "batch_management_fees_pending": "6.814473675300640943",
+      "coll": "5505.079708015474731907",
+      "coll_value": "15099485.606567299134184009",
+      "debt_pending": "12.83714434251405225",
+      "debt_active": "4574666.625601510173618718",
+      "debt": "4574666.625601510173618718",
+      "value_locked": "18922213.280123962930234021",
+      "interest_rate_avg": "0.054917970102827831",
+      "sp_apy": "0.049290341824449617",
+      "apy_avg": "0.049290341824449617",
+      "sp_apy_avg_1d": "0.049290341824449614",
+      "sp_apy_avg_7d": "0.6256893978998429"
+    }
+  },
+  "boldYield": [
+    {
+      "protocol": "Asymmetry",
+      "asset": "ysyBOLD",
+      "link": "https://usdaf.asymmetry.finance/borrow/ysybold",
+      "weekly_apr": 0.090441,
+      "total_apr": "20.9% - 108.1%",
+      "tvl": 956808.6561042666
+    },
+    {
+      "protocol": "Yearn",
+      "asset": "yBOLD",
+      "link": "https://yearn.fi/v3/1/0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+      "weekly_apr": 0.090441,
+      "total_apr": "20.9% - 108.1%",
+      "tvl": 4194160
+    },
+    {
+      "protocol": "Pendle",
+      "asset": "LP ysyBOLD 2026-05-28",
+      "link": "https://app.pendle.finance/trade/pools/0x83b2c0b470ff5f2a60d2bf2ae109766e8bb3e862/zap/in?chain=ethereum",
+      "weekly_apr": 0.08662,
+      "total_apr": "14.6% - 58.2%",
+      "tvl": 379987.6418416608
+    }
+  ],
+  "sBOLD": {
+    "protocol": "K3 Capital",
+    "asset": "sBOLD",
+    "link": "https://liquity.app/earn/sbold",
+    "weekly_apr": 0.03161734545894104,
+    "total_apr": "15.1% - 102.3%",
+    "tvl": 8360167.41185673
+  },
+  "yBOLD": {
+    "protocol": "Yearn",
+    "asset": "yBOLD",
+    "link": "https://yearn.fi/v3/1/0x9F4330700a36B29952869fac9b33f45EEdd8A3d8",
+    "weekly_apr": 0.090441,
+    "total_apr": "20.9% - 108.1%",
+    "tvl": 4194160
+  },
+  "prices": {
+    "ETH": "2363.18",
+    "LQTY": "0.293307",
+    "LEGACY_BOLD": "0.999003",
+    "BOLD": "0.999342",
+    "LUSD": "1.001",
+    "RETH": "2740.94",
+    "SDEX": "0.00179294",
+    "WSTETH": "2909.5"
+  }
+}
